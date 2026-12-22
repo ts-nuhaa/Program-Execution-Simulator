@@ -54,6 +54,9 @@ export default {
   <h1>BICS 1302<br>Introduction to Computer Organization<hr>Program Execution Simulator</h1>
   <p>by Group 8</p>
 
+  <p>Program execution is the process by which a computer carries out a program's instructions,
+    repeatedly fetching, decoding, and executing them until the program finishes.</p>
+
   <div class="container">
     <div class="scenario">
       <p>

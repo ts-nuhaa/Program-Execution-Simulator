@@ -56,6 +56,25 @@ export default {
 
   <p>Program execution is the process by which a computer carries out a program's instructions,
     repeatedly fetching, decoding, and executing them until the program finishes.</p>
+  <h4>Internal CPU Registers</h4>
+  <p>
+    Program counter (PC) : Address of instruction<br>
+    Instruction Register (IR) : Instruction being executed<br>
+    Accumulator (AC) : Temporary storage
+  </p>
+  <h4>Instruction Format</h4>
+  <!-- <p style = "font-size: smaller;"><i>
+    Each format consists of 16 bit spaces
+  </i></p> -->
+  <p>0[_Opcode_]3|4[____Address____]15</p>
+  <h4>Integer Format</h4>
+  <p>0[_]|1[_______Magnitude_______]15</p>
+  <h4>Examples of Opcodes</h4>
+  <p>
+    0001(1) = Load AC from memory<br>
+    0010(2) = Store AC to memory<br>
+    0101(5) = Add to AC from memory
+  </p>
 
   <div class="container">
     <div class="scenario">
@@ -106,7 +125,7 @@ export default {
   <button @click="reset">Reset</button>
 
   <p style="font-size: smaller;">
-  &copy; 2026 Khairunnuha Mohd Halim - All rights reserved.
+  &copy; 2026 BICS 1302 Sect 3 Group 8 | Developed by Khairunnuha. All rights reserved.
   </p>
 </template>
 
